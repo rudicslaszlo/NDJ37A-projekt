@@ -67,9 +67,9 @@ ___
 ___
 <!-- @set-align left -->
 - Tesztvideók kiválasztása
-- Videóbetöltés, detektálás és követés.
-- Trajektóriák, áthaladásszámlálás, méret- és sebességbecslés.
-- Merev és fuzzy besorolás, forgalmi mutatók, eredménynézet, futásmentés és export.
+- Videóbetöltés, detektálás és követés
+- Forgalmi mutatók számítása
+- Eredménynézet, futásmentés és export
 
 ---
 <!--@slide kockazatok-->
