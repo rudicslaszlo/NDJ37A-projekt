@@ -21,7 +21,7 @@ Projektazonosító: 2026-ST-01
 ## A specifikáció összefoglalása
 ___
 <!-- @set-align left -->
- A projekt célja rendszer egy olyan megvalósítása, amely közúti videófelvételeken automatikusan detektálja és követi a járműveket, majd a járműtrajektóriákból forgalmi statisztikakat számít.
+ A projekt célja egy olyan rendszer megvalósítása, amely közúti videófelvételeken automatikusan detektálja és követi a járműveket, majd a járműtrajektóriákból forgalmi statisztikakat számít.
 
 ---
 <!--@slide felhasznaloi utak-->
